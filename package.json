@@ -1,0 +1,23 @@
+{
+  "name": "nodejs-sdk",
+  "version": "1.0.0",
+  "description": "Official TRADERMADE Node.js SDK",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "tardermade",
+    "forex",
+    "api",
+    "sdk"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3"
+  }
+}
