@@ -3,16 +3,11 @@ import TraderMade from "../src/index.js";
 console.log("Test started");
 
 const tm = new TraderMade();
-tm.setRestApiKey(process.env.TRADERMADE_API_KEY || "F_rt91jDCXM6UwBKj75L");
+tm.setRestApiKey("api_key");
 
 (async () => {
     const data = await tm.getRestApiKey();
     console.log("API key:", data);
-})();
-
-(async () => {
-    const data = await tm.getLiveCurrencyList();
-    console.log("Currency list:", data);
 })();
 
 (async () => {
